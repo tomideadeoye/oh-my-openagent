@@ -1,0 +1,17 @@
+{
+  "name": "@orion/opencode-plugin",
+  "version": "0.1.0",
+  "description": "Orion — OpenCode plugin that transforms OhMyOpenCode into Orion orchestrator",
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target bun --format esm --external zod --external oh-my-openagent",
+    "prepublish": "npm run build"
+  },
+  "dependencies": {
+    "oh-my-openagent": "^4.13.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
